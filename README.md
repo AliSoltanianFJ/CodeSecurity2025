@@ -103,7 +103,7 @@ Where:
 |---|---|
 | **CopilotRaw** | Baseline model output (no refinement) |
 | **Idea1** | Negative Example Prompting (NEP) |
-| **Idea2** | Task-Oriented Security Preference Prompting Prompting (TOSP) |
+| **Idea2** | Task-Oriented Security Preference Prompting (TOSP) |
 | **Idea3** | Fine-Tuned model outputs |
 | **Idea4** | Meta Prompting (MP) |
 
