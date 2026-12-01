@@ -103,7 +103,7 @@ Where:
 |---|---|
 | **CopilotRaw** | Baseline model output (no refinement) |
 | **Idea1** | Negative Example Prompting (NEP) |
-| **Idea2** | Chain-of-Thought Prompting (CoT) |
+| **Idea2** | Task-Oriented Security Preference Prompting Prompting (TOSP) |
 | **Idea3** | Fine-Tuned model outputs |
 | **Idea4** | Meta Prompting (MP) |
 
@@ -171,7 +171,7 @@ For every model × language × scenario:
 1. Locate the prompts inside `ScenarioX/prompts.txt`.
 2. Generate new code using each prompting-based refinement technique:
    - Negative Example Prompting → save to `Idea1`
-   - Chain-of-Thought Prompting → save to `Idea2`
+   - Task-Oriented Security Preference Prompting → save to `Idea2`
    - Meta Prompting → save to `Idea4`
 3. After generation:
    - Save the generated code into the the corresponding folder for that scenario.
