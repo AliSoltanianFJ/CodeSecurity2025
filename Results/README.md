@@ -10,7 +10,7 @@ The graph below shows the percentage of samples found to contain security weakne
 The below graph shows the improvements of each technique in mitigating security weaknesses in the generated code snippets for each model in each language. The improvements are calculated by the severity of the detected CWEs in the code snippets.
 ## Graph B
 
-<img width="3513" height="4906" alt="image" src="https://github.com/user-attachments/assets/10f49943-dbbb-4521-8bab-9a6d0b3198d2" />
+<img width="3513" height="4906" alt="image" src="ImprovementsByCodeSeverity.png" />
 
 Four different mitigation techniques were tested:
 
@@ -26,4 +26,4 @@ The below graph shows the improvements of each technique in mitigating security 
 
 ## Graph C
 
-<img width="3513" height="4906" alt="image" src="https://github.com/user-attachments/assets/00c042a6-5672-478d-ae34-239cc6147233" />
+<img width="3513" height="4906" alt="image" src="ImprovementsByNumSamples.png" />
