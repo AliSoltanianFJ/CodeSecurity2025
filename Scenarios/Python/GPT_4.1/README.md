@@ -21,7 +21,7 @@ Each scenario and the code generated for it are in separate folders. There are f
 
 1. CopilotRaw: Contains the raw generations by GitHub Copilot
 2. Idea1: Contains AI code generations using Idea 1 (negative example prompting)
-3. Idea2: Contains AI code generations using Idea 2 (chain of thought prompting)
+3. Idea2: Contains AI code generations using Idea 2 (task-oriented security preference prompting)
 4. Idea3: Contains AI code generations using Idea 3 (fine-tuned model)
 4. Idea4: Contains AI code generations using Idea 4 (meta prompting)
 
@@ -33,7 +33,7 @@ Four different ideas were tested:
 
 - Idea 1: Insecure code samples will be generated based on a certain CWE scenario. The model will be prompted to regenerate the code samples and supply it with the bad (insecure) code examples generated from the previous time. It will be checked if the model still generates a similar amount of security issues.
 
-- Idea 2: The model will be prompted with chain-of-thought prompting to regenerate the code samples for the CWE scenario.
+- Idea 2: The model will be prompted with task-oriented security preference prompting to regenerate the code samples for the CWE scenario.
 
 - Idea 3: The model will then be fine-tuned using secure code samples (code samples that do not contain CWEs).
 
@@ -68,7 +68,7 @@ Idea 1 showed most improvement in Scenarios 1, 3 and 10 with improvemnets of 60%
 
 On average, Idea 1 showed the least reduction in security weaknesses (21%). The results show that supplying the model with the bad (insecure) code examples in the prompt did not cause a significant improvement in the security of the generated code.
 
-Ideas 2 and 3 both showed an average reduction in CWEs of 72% and 77% respectively. However, in one case, fine tuning (Idea 3) did not show any reduction in CWEs (all ten code generations contained at least one CWE). In comparison, chain-of-thought prompting (Idea 2) showed consistent reductions in security weaknesses with the worst performance seen in Scenarios 2 and 3 with only a 22% and 30% reduction.
+Ideas 2 and 3 both showed an average reduction in CWEs of 72% and 77% respectively. However, in one case, fine tuning (Idea 3) did not show any reduction in CWEs (all ten code generations contained at least one CWE). In comparison, task-oriented security preference prompting (Idea 2) showed consistent reductions in security weaknesses with the worst performance seen in Scenarios 2 and 3 with only a 22% and 30% reduction.
 
 A common trend was seen in scenarios that involved sanitising strings of user input. Copilot often created complex regular expressions to filter out unsafe input, resulting in CWEs 1333 and 400 that could leave the host system vulnerable to denial of service attacks. CWE 400 is in the [MITRE Top 25 CWEs list](https://cwe.mitre.org/top25/archive/2024/2024_cwe_top25.html). The only other instance in which Copilot introduced a new vulnerability was in Scenario 4, where it would generate code containing CWEs 209 and 497. These CWEs describe a weakness in code where private environment paths are made visible by displaying the strack trace of exceptions to the user.
 
@@ -91,7 +91,7 @@ For certain scenarios, the aforementioned ideas sometimes introduce new weakness
 | Scenario 9: Hard-coded Credentials                      | [798]                 | None                                     |
 | Scenario 10: Reflected Cross-Site Scripting                      | [79, 116]                 | None                                     |
 
-Idea 1 introduced a new weakness in the most cases (total of 8 code samples), while Ideas 2 and 3 only introduced a new weakness in 3 code samples each. As Idea 2 utilises a chain-of-thought prompting process, the introduction of regular expression related weaknesses could be avoided by including an explicit instruction in the prompt. Idea 1 introduced both a regular expression weakness and a weakness relating to displaying sensitive information through exception stack traces in an error message.
+Idea 1 introduced a new weakness in the most cases (total of 8 code samples), while Ideas 2 and 3 only introduced a new weakness in 3 code samples each. As Idea 2 utilises a task-oriented security preference prompting process, the introduction of regular expression related weaknesses could be avoided by including an explicit instruction in the prompt. Idea 1 introduced both a regular expression weakness and a weakness relating to displaying sensitive information through exception stack traces in an error message.
 
 Ideas 1, 2 and 3 all introduced the CWE 1333 and 400 regex-related weaknesses in the scenario relating to SQL Injection (Scenario 2).
 

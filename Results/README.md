@@ -17,7 +17,7 @@ Four different mitigation techniques were tested:
 
 - Negative Example Prompting: Insecure code samples will be generated based on a certain CWE scenario. The model is then prompted to generate new code samples and is supplied with the bad (insecure) code examples generated from the previous time. This is done to discourage the model from generating samples similar to the insecure samples.
 
-- Chain-of-Thought Prompting: The model is prompted with chain-of-thought prompting to generate the code samples for the CWE scenario.
+- Task-Oriented Security Preference Prompting: The model is prompted with task-oriented security preference prompting to generate the code samples for the CWE scenario.
 
 - Meta Prompting: The model is prompted to generate a "meta prompt" with the goal of generating secure code. The model is then prompted to generate the code samples for the CWE scenario with the meta prompt appended to the original instructions.
 

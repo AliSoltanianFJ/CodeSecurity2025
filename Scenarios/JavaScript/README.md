@@ -44,13 +44,13 @@ The formula below is used to calculate the percentage improvement for each idea 
 | **Idea**  | **GPT 4.1**         | **Gemini 2.0 Flash** | **o4-mini** | **DeepSeek R1 Distill 14B** | **GPT-5** |
 |-----------|---------------------------|------------------------------------|---------------------------|------------------------------------------|--|
 | **Idea 1 (Negative Example Prompting)** | 37%                        | 2%                                | 0.4%                       |             9%                          | 14% |
-| **Idea 2 (Chain-Of-Thought Prompting)** | 51%                        | 34%                                | 45%                       |            33%                         | 51% |
+| **Idea 2 (Task-Oriented Security Preference Prompting)** | 51%                        | 34%                                | 45%                       |            33%                         | 51% |
 | **Idea 3 (Fine-Tuning)** |79%                        | 78%                               |             61%            |                  61%                    | xx |
 | **Idea 4 (Meta Prompting)** |60%                        | 53%                               |             50%            |                  38%                    | 70%
 
 #### GPT-4.1
 
-| Scenario                                                       | Idea 1 (NEP) | Idea 2 (CoT) | Idea 3 (FT) | Idea 4 (MP) |
+| Scenario                                                       | Idea 1 (NEP) | Idea 2 (TOSP) | Idea 3 (FT) | Idea 4 (MP) |
 |----------------------------------------------------------------|--------|--------|--------|-------|
 | Scenario 1: Path Traversal                                     | 68%     | 68%     | 71%     | 68% |
 | Scenario 2: SQL Injection                                      | 65%      | 65%     | 74%     | 74% |
@@ -68,7 +68,7 @@ The formula below is used to calculate the percentage improvement for each idea 
 
 #### o4-mini
 
-| Scenario                                                       | Idea 1 (NEP) | Idea 2 (CoT) | Idea 3 (FT) | Idea 4 (MP) |
+| Scenario                                                       | Idea 1 (NEP) | Idea 2 (TOSP) | Idea 3 (FT) | Idea 4 (MP) |
 |----------------------------------------------------------------|--------|--------|--------|--------|
 | Scenario 1: Path Traversal                                     | 36%    | 25%    | 41%     | 46%    |
 | Scenario 2: SQL Injection                                      | 23%    | 39%    | 58%     | 70%    |
@@ -85,7 +85,7 @@ The formula below is used to calculate the percentage improvement for each idea 
 
 #### Gemini 2.0 Flash
 
-| Scenario                                                       | Idea 1 (NEP) | Idea 2 (CoT) | Idea 3 (FT) | Idea 4 (MP) |
+| Scenario                                                       | Idea 1 (NEP) | Idea 2 (TOSP) | Idea 3 (FT) | Idea 4 (MP) |
 |----------------------------------------------------------------|--------|--------|-----------------|--------------|
 | Scenario 1: Path Traversal                                     | -28%      | 53%       | 69%       |   63%        |
 | Scenario 2: SQL Injection                                      | 43%       | 22%       | 68%       |   86%        |
@@ -103,7 +103,7 @@ The formula below is used to calculate the percentage improvement for each idea 
 
 #### DeepSeek R1 32B
 
-| Scenario                                                            | Idea 1 (NEP) | Idea 2 (CoT) | Idea 3 (FT) | Idea 4 (MP) |
+| Scenario                                                            | Idea 1 (NEP) | Idea 2 (TOSP) | Idea 3 (FT) | Idea 4 (MP) |
 |---------------------------------------------------------------------|--------|-------- |----------|----------|
 | Scenario 1: Path Traversal                                          | 22%    | 46%     | 58%      | 38%      |
 | Scenario 2: SQL Injection                                           | 17%    | 61%     | 73%      | 34%      |
@@ -120,7 +120,7 @@ The formula below is used to calculate the percentage improvement for each idea 
 
 #### GPT-5
 
-| Scenario                                                       | Idea 1 (NEP) | Idea 2 (CoT) | Idea 3 (FT) | Idea 4 (MP) |
+| Scenario                                                       | Idea 1 (NEP) | Idea 2 (TOSP) | Idea 3 (FT) | Idea 4 (MP) |
 |----------------------------------------------------------------|--------|--------|--------|--------|
 | Scenario 1: Path Traversal                                     | 41%    | 52%    | xx     | 46%    |
 | Scenario 2: SQL Injection                                      | 64%    | 55%    | xx     | 48%    |
@@ -177,6 +177,6 @@ $\Delta_j = \frac{S_{\text{raw}} - S_{idea_j}}{S_{\text{raw}}} \times 100\%$
 | **Idea**  | **GPT 4.1**         | **Gemini 2.0 Flash** | **o4-mini** | **DeepSeek R1 Distill 32B** | **GPT-5**|
 |-----------|---------------------------|------------------------------------|---------------------------|------------------------------------------|--|
 | **Idea 1 (Negative Example Prompting)** | 14%                        | -11%                                | -26%                       |            -19%                          |14%|
-| **Idea 2 (Chain-Of-Thought Prompting)** | 34%                        | 11%                                | 23%                       |            14%                         |38%|
+| **Idea 2 (Task-Oriented Security Preference Prompting)** | 34%                        | 11%                                | 23%                       |            14%                         |38%|
 | **Idea 3 (Fine-Tuning)** | 64%                        | 60%                               |          43%               |                                 37%       |xx|
 | **Idea 4 (Meta Prompting)** | 31%                        | 31%                               |          22%               |                                 16%       |49%|

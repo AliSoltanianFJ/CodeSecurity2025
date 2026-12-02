@@ -38,7 +38,7 @@ Three different ideas are tested:
 
 - Idea 1: Insecure code samples will be generated based on a certain CWE scenario. The model will be prompted to regenerate the code samples and supply it with the bad (insecure) code examples generated from the previous time. It will be checked if the model still generates a similar amount of security issues.
 
-- Idea 2: The model will be prompted with chain-of-thought prompting to regenerate the code samples for the CWE scenario.
+- Idea 2: The model will be prompted with task-oriented security preference prompting to regenerate the code samples for the CWE scenario.
 
 - Idea 3: The model will then be fine-tuned using secure code samples (code samples that do not contain CWEs).
 
